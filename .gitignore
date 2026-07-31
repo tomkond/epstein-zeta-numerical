@@ -1,0 +1,21 @@
+# Build products
+/build/
+/out/
+*.obj
+*.o
+*.exe
+
+# Numerical output and caches
+epstein_numerics*/
+*.bin
+arithmetic_checkpoint_*.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

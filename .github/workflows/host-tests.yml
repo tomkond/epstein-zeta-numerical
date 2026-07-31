@@ -1,0 +1,30 @@
+name: Host-side checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Compile and run coefficient test
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Wpedantic -Iinclude \
+              tests/test_coefficients.cpp -o test_coefficients
+          ./test_coefficients
+
+      - name: Compile and run sampling test
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Wpedantic -Iinclude \
+              tests/test_sampling.cpp src/zero_io.cpp -o test_sampling
+          ./test_sampling
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check plotting script syntax
+        run: python -m py_compile scripts/plot_figures.py
