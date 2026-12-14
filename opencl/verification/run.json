@@ -1,0 +1,55 @@
+{
+  "device": {
+    "id": 0,
+    "name": "AMD Radeon RX 9060 XT",
+    "chip": "gfx1200",
+    "vendor": "Advanced Micro Devices, Inc.",
+    "driver": "3686.0 (PAL,LC)",
+    "units": 16,
+    "fp64": true,
+    "unified": false,
+    "memory": 17095983104,
+    "max_group": 256,
+    "little": true
+  },
+  "python": "3.14.10",
+  "platform": "Windows",
+  "utc": "2026-12-14T08:18:06.002954+00:00",
+  "source_ordinates_sha256": "d21d9e3c832b95be580310ba3734cf2da2820f8ff535c6d4d5ef262076947de5",
+  "height_rule": "gamma_N inclusive",
+  "preflight": {
+    "direct_lattice_25000_max_absolute": 5.093170329928398e-11,
+    "M29": 1121.0247682145343,
+    "longer_cutoff_max_scaled_32": 7.6584072417063e-10
+  },
+  "mode": "direct OpenCL",
+  "through": 1000000,
+  "segment": 4194304,
+  "batch": 512,
+  "code_and_grid_sha256": "36b59627de605567e82ea7fdf35350981b56e5c1f3e625a43806ce68e563fae6",
+  "refinements": 12,
+  "independent_refinement_recheck": false,
+  "euler_maclaurin_factor": 2,
+  "bernoulli_terms": 14,
+  "initial_positions": {
+    "zeros": 0,
+    "integers": 0
+  },
+  "checkpoint_seconds": {
+    "zeros": 769.8401397999842,
+    "integers": 1945.7665838999965
+  },
+  "samples": 3496,
+  "full_grid": true,
+  "last_N": 1747145,
+  "last_gamma": "999999.37240506697",
+  "last_X20": 506605282325,
+  "last_X4": 101321056465,
+  "table_check": {
+    "intervals": 10,
+    "compared_values": 70,
+    "differences": []
+  },
+  "finished_utc": "2026-12-14T09:03:21.901739+00:00",
+  "samples_sha256": "e47fa579e8923c0b5703da0883ca4c848dfa277954b3cfbad5d10971f358c507"
+}

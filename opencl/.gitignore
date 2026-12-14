@@ -1,0 +1,9 @@
+# Local inputs, generated outputs and restart files
+/input/ordinates.f64.xz
+/zeros.txt
+/results/
+/results-*/
+/replot*/
+/device-check.json
+*.sqlite3
+*.sqlite3-*

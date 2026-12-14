@@ -1,0 +1,52 @@
+{
+  "device": {
+    "id": 0,
+    "name": "AMD Radeon RX 9060 XT",
+    "chip": "gfx1200",
+    "vendor": "Advanced Micro Devices, Inc.",
+    "driver": "3686.0 (PAL,LC)",
+    "units": 16,
+    "fp64": true,
+    "unified": false,
+    "memory": 17095983104,
+    "max_group": 256,
+    "little": true
+  },
+  "python": "3.14.10",
+  "platform": "Windows",
+  "utc": "2026-12-14T08:17:49.222451+00:00",
+  "source_ordinates_sha256": "d21d9e3c832b95be580310ba3734cf2da2820f8ff535c6d4d5ef262076947de5",
+  "height_rule": "gamma_N inclusive",
+  "checks": {
+    "direct_lattice_25000_max_absolute": 5.093170329928398e-11,
+    "M29": 1121.0247682145343,
+    "longer_cutoff_max_scaled_32": 7.6584072417063e-10,
+    "intervals": [
+      {
+        "first": 29,
+        "last": 529,
+        "max_scaled": 1.0318680555106052e-13
+      },
+      {
+        "first": 174029,
+        "last": 174529,
+        "max_scaled": 3.9828411993282105e-12
+      },
+      {
+        "first": 849529,
+        "last": 850029,
+        "max_scaled": 4.450605856685503e-11
+      },
+      {
+        "first": 1399529,
+        "last": 1400029,
+        "max_scaled": 4.044206253837749e-11
+      },
+      {
+        "first": 1747029,
+        "last": 1747145,
+        "max_scaled": 1.3191836184302994e-11
+      }
+    ]
+  }
+}

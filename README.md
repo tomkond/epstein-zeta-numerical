@@ -1,4 +1,15 @@
-# Epstein-zeta discrete second moment: CUDA numerical figures
+# Epstein zeta discrete second moment
+
+Two implementations are available. For the revised numerical results in Section 2, use [OpenCL](opencl/README.md).
+
+| Implementation | Sampling height | Hardware | Report |
+| --- | --- | --- | --- |
+| [OpenCL](opencl/README.md) | $T_N=\gamma_N$, inclusive endpoint | AMD or NVIDIA with double precision | Four tables and two vector figures |
+| [Original CUDA](#original-cuda-implementation) | $T_N=(\gamma_N+\gamma_{N+1})/2$, strict endpoint | NVIDIA with CUDA | Four figures |
+
+The OpenCL calculation uses a one-column `zeros.txt` at the repository root. See the [numerical method](opencl/METHOD.md), [complete AMD run](opencl/verification/run.json) and [validation results](opencl/verification/device-check.json). The instructions below describe the original CUDA version.
+
+## Original CUDA implementation
 
 This repository contains the reproducible numerical code for the figures
 associated with the discrete second moment of the Epstein zeta function at the

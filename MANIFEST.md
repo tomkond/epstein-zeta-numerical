@@ -1,5 +1,15 @@
 # Package contents
 
+## OpenCL calculation at the Nth zero
+
+- [opencl/README.md](opencl/README.md) covers the Python driver, GPU kernels and launchers.
+- [opencl/METHOD.md](opencl/METHOD.md) describes the sampling convention and arithmetic.
+- `opencl/input/` holds 12 refined ordinates. Supply the original `zeros.txt` locally.
+- `opencl/layout/` and `opencl/tests/` contain report layouts and reference checks.
+- `opencl/verification/` records the full AMD run, summary and device checks.
+
+## Original CUDA calculation
+
 - `CMakeLists.txt`: CMake build for the CUDA executable and host tests.
 - `README.md`: build, run, restart, and plotting instructions.
 - `CHANGELOG.md`: summary of the public modular version.

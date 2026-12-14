@@ -1,0 +1,75 @@
+\begin{figure}[htpb]
+ \centering
+ \includegraphics[height=0.29\textheight]
+ {figures/figure1_M_and_S1plusS2_over_Tlog3.pdf}
+ \caption{$M_{Q_{20}}(T_N)$ and $S_{1,Q_{20}}(T_N)+S_{2,Q_{20}}(T_N)$, where $Q_{20}(m,n)=m^2+5n^2$.}
+ \label{fig:main_vs_both}
+
+\end{figure}
+
+
+\begin{table}[htbp]
+\centering
+\caption{Interval averages over the indicated height ranges. The second
+column gives the average of the normalized discrete moment, and the
+third gives the average of the normalized two-term expression
+\(S_{1,Q_{20}}+S_{2,Q_{20}}\).}
+\begin{tabular}{@{}lrr@{}}
+\hline
+Height interval $T_N$ & $M_{Q_{20}}/[T_N(\log T_N)^3]$ & $(S_{1,Q_{20}}+S_{2,Q_{20}})/[T_N(\log T_N)^3]$ \\
+\hline
+%ROWS1%
+\hline
+\end{tabular}
+ \label{tbl:main_vs_both}
+\end{table}
+
+
+\begin{table}[htbp]
+\centering
+\caption{For each height interval in the first column, the second and third columns report the mean normalized values of \(S_{1,Q_{20}}\) and \(S_{2,Q_{20}}\), respectively. All sampled values entering a given average have the same sign and exhibit no large oscillations.}
+\begin{tabular}{@{}lrr@{}}
+\hline
+Height interval $T_N$ & $S_{1,Q_{20}}/[T_N(\log T_N)^3]$ & $S_{2,Q_{20}}/[T_N(\log T_N)^3]$ \\
+\hline
+%ROWS2%
+\hline
+\end{tabular}
+\label{tbl:S_1_vs_S_2}
+\end{table}
+
+
+\begin{table}[htbp]
+\centering
+\caption{For each height interval, the second and third columns report the mean normalized values of the class-number-one arithmetic terms \(S_{1,Q_4}\) and \(S_{2,Q_4}\), respectively.}
+\begin{tabular}{@{}lrr@{}}
+\hline
+Height interval $T_N$ & $S_{1,Q_4}/[T_N(\log T_N)^3]$ & $S_{2,Q_4}/[T_N(\log T_N)^3]$ \\
+\hline
+%ROWS3%
+\hline
+\end{tabular}
+\label{tbl:class_number_1}
+\end{table}
+
+\begin{figure}[htbp]
+ \centering
+ \includegraphics[height=0.3\textheight]
+ {figures/figure4_error_over_Tlog2}
+ \caption{$M_{Q_{20}}(T_N)-S_{1,Q_{20}}(T_N)-S_{2,Q_{20}}(T_N)$, where $Q_{20}(m,n)=m^2+5n^2$.}
+ \label{fig:error_normalized}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Maximum normalized absolute error over all sampled values of \(T_N\) in each height interval.}
+\begin{tabular}{lr}
+\hline
+Height interval $T_N$ & $\max |E_{Q_{20}}|/[T_N(\log T_N)^2]$ \\
+\hline
+%ROWS4%
+\hline
+\end{tabular}
+ \label{tbl:error_normalized}
+\end{table}
+\clearpage

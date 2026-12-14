@@ -19,3 +19,6 @@ __pycache__/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Shared input for the CUDA and OpenCL calculations
+/zeros.txt
